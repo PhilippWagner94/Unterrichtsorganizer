@@ -122,7 +122,7 @@ Stand: 26.11.2026 – Planungsphase, noch kein Code.
 ### Vorgeschlagene Ordnerstruktur
 
 ```
-unterrichtsorganzier/
+unterrichtsorganizer/
 ├─ README.md
 ├─ docs/
 │  ├─ KONZEPT.md

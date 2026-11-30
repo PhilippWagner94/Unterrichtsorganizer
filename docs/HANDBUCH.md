@@ -18,7 +18,7 @@ Er hilft bei:
 
 ## 2. Installation (iPhone und Android)
 
-1. Die Adresse der App in **Safari** (iPhone) oder **Chrome** (Android) öffnen: https://philippwagner94.github.io/Unterrichtsorganzier/
+1. Die Adresse der App in **Safari** (iPhone) oder **Chrome** (Android) öffnen: https://philippwagner94.github.io/Unterrichtsorganizer/
 2. iPhone: Teilen-Symbol → „Zum Home-Bildschirm". Android: Menü → „App installieren" bzw. „Zum Startbildschirm".
 3. Die App startet danach wie eine normale App und funktioniert auch ohne Internet.
 

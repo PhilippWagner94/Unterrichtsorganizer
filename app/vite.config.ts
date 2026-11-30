@@ -3,8 +3,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
-// GitHub Pages: https://<nutzer>.github.io/Unterrichtsorganzier/
-const BASE = process.env.BASE_PATH ?? '/Unterrichtsorganzier/';
+// GitHub Pages: https://<nutzer>.github.io/Unterrichtsorganizer/
+const BASE = process.env.BASE_PATH ?? '/Unterrichtsorganizer/';
 
 export default defineConfig({
   base: BASE,

@@ -11,7 +11,7 @@ Ausführliche Anleitung: [docs/HANDBUCH.md](docs/HANDBUCH.md)
 
 ## Veröffentlichen (GitHub Pages)
 Repository → Settings → Pages → **Source: GitHub Actions**. Danach baut `.github/workflows/deploy.yml`
-bei jedem Push auf `main` die App. Adresse: https://philippwagner94.github.io/Unterrichtsorganzier/
+bei jedem Push auf `main` die App. Adresse: https://philippwagner94.github.io/Unterrichtsorganizer/
 
 ## iPhone
 Adresse in **Safari** öffnen → Teilen → „Zum Home-Bildschirm“. Danach läuft die App wie eine normale App, auch offline.
